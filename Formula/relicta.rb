@@ -5,21 +5,21 @@
 class Relicta < Formula
   desc "AI-powered release governance for modern software teams"
   homepage "https://github.com/relicta-tech/relicta"
-  version "4.2.0"
+  version "4.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/relicta-tech/relicta/releases/download/v4.2.0/relicta_darwin_amd64.tar.gz"
-      sha256 "9bc674f784055a1933ab1612c6059b1ee93f23b731772d3cd7a65faaf11888e6"
+      url "https://github.com/relicta-tech/relicta/releases/download/v4.3.0/relicta_darwin_amd64.tar.gz"
+      sha256 "16b98b9265b025db828361e395ec7223803d6abaaaf35f4392fb867208af782e"
 
       define_method(:install) do
         bin.install "relicta"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/relicta-tech/relicta/releases/download/v4.2.0/relicta_darwin_arm64.tar.gz"
-      sha256 "fe6776fc67b3ab71c6cacd8cae1d6e6df1adebbf565e7ea6a895d311fb2e5db2"
+      url "https://github.com/relicta-tech/relicta/releases/download/v4.3.0/relicta_darwin_arm64.tar.gz"
+      sha256 "7833b5f25cfc2457d98267c6b8e4452c74bcad3db1423035c49a2dbf428e93ac"
 
       define_method(:install) do
         bin.install "relicta"
@@ -29,15 +29,15 @@ class Relicta < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/relicta-tech/relicta/releases/download/v4.2.0/relicta_linux_amd64.tar.gz"
-      sha256 "5988e6857230c3baab3438e3cd94fc8f0de61d3167c73fdd45e43cd95a60785a"
+      url "https://github.com/relicta-tech/relicta/releases/download/v4.3.0/relicta_linux_amd64.tar.gz"
+      sha256 "3efd82925510d3c025000c49455453a08ef19b06b38ed9e93a2652c850ac071c"
       define_method(:install) do
         bin.install "relicta"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/relicta-tech/relicta/releases/download/v4.2.0/relicta_linux_arm64.tar.gz"
-      sha256 "07e190b8b572f116582a38f90b98f071352cb5b0e5a3a6098546e13de17fd9c9"
+      url "https://github.com/relicta-tech/relicta/releases/download/v4.3.0/relicta_linux_arm64.tar.gz"
+      sha256 "5de1c806a41ccade675c5d5de25a10b2e68ef9b945be25027d3f87872ef2976e"
       define_method(:install) do
         bin.install "relicta"
       end
